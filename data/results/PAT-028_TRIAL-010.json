@@ -1,0 +1,106 @@
+{
+  "patient_id": "PAT-028",
+  "trial_id": "TRIAL-010",
+  "eligible": false,
+  "confidence": 0.0,
+  "criteria_results": [
+    {
+      "criterion_id": "TRIAL-010-C01",
+      "kind": "inclusion",
+      "type": "diagnosis",
+      "passed": true,
+      "reason": "dx C18",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C02",
+      "kind": "inclusion",
+      "type": "age",
+      "passed": true,
+      "reason": "age 69.0",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C03",
+      "kind": "inclusion",
+      "type": "ecog",
+      "passed": true,
+      "reason": "ECOG 0.0",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C04",
+      "kind": "inclusion",
+      "type": "lab",
+      "passed": true,
+      "reason": "anc=1.58 vs >=1.5",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C05",
+      "kind": "inclusion",
+      "type": "lab",
+      "passed": true,
+      "reason": "platelets=200.0 vs >=100.0",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C06",
+      "kind": "inclusion",
+      "type": "lab",
+      "passed": false,
+      "reason": "bilirubin=2.4 vs <=1.5",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C07",
+      "kind": "exclusion",
+      "type": "washout",
+      "passed": true,
+      "reason": "washout",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C08",
+      "kind": "exclusion",
+      "type": "contraindication",
+      "passed": true,
+      "reason": "contra none",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C09",
+      "kind": "exclusion",
+      "type": "note_fact",
+      "passed": false,
+      "reason": "note active_infection=None",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-010-C10",
+      "kind": "exclusion",
+      "type": "note_fact",
+      "passed": false,
+      "reason": "note cns_metastases=None",
+      "computed_by": "code"
+    }
+  ],
+  "extracted_facts": {},
+  "cited_chunks": [],
+  "requires_clinician_review": true,
+  "review_reasons": [
+    "LOW_CONFIDENCE",
+    "BORDERLINE_LAB",
+    "EXTRACTION_FAILED"
+  ],
+  "rationale": "code-computed eligibility over structured criteria; LLM extracted note facts only",
+  "audit_key": "audit/PAT-028/TRIAL-010/recommendation-20261209T122330Z.json",
+  "retrieved_criteria": [
+    "TRIAL-010-C10",
+    "TRIAL-010-C09",
+    "TRIAL-010-C01",
+    "TRIAL-010-C03",
+    "TRIAL-010-C02",
+    "TRIAL-010-C04"
+  ]
+}

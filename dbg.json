@@ -1,0 +1,1 @@
+[{"Rules": [{"ResourceType": "collection", "Resource": ["collection/*"], "Permission": ["aoss:*"]}, {"ResourceType": "index", "Resource": ["index/*/*"], "Permission": ["aoss:*"]}], "Principal": ["arn:aws:iam::592444418608:root"]}]

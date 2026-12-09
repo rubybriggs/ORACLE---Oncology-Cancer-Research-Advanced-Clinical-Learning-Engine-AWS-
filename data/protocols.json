@@ -1,0 +1,1352 @@
+[
+  {
+    "trial_id": "TRIAL-001",
+    "title": "Phase II study in C50",
+    "icd_group": "C50",
+    "sections": [
+      {
+        "section_id": "TRIAL-001-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C50. Age between 18 and 75 years at enrollment. ECOG performance status 0 to 1. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 21 days before enrollment. Concurrent use of warfarin is prohibited. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-001-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C50"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C50."
+      },
+      {
+        "criterion_id": "TRIAL-001-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 75
+        },
+        "prose": "Age between 18 and 75 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-001-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 1
+        },
+        "prose": "ECOG performance status 0 to 1."
+      },
+      {
+        "criterion_id": "TRIAL-001-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-001-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-001-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-001-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 21
+        },
+        "prose": "Chemotherapy within 21 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-001-C08",
+        "kind": "exclusion",
+        "type": "contraindication",
+        "params": {
+          "drugs": [
+            "warfarin"
+          ]
+        },
+        "prose": "Concurrent use of warfarin is prohibited."
+      },
+      {
+        "criterion_id": "TRIAL-001-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-001-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-002",
+    "title": "Phase II study in C34",
+    "icd_group": "C34",
+    "sections": [
+      {
+        "section_id": "TRIAL-002-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C34. Age between 18 and 85 years at enrollment. ECOG performance status 0 to 1. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 28 days before enrollment. Concurrent use of amiodarone is prohibited. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-002-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C34"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C34."
+      },
+      {
+        "criterion_id": "TRIAL-002-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 85
+        },
+        "prose": "Age between 18 and 85 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-002-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 1
+        },
+        "prose": "ECOG performance status 0 to 1."
+      },
+      {
+        "criterion_id": "TRIAL-002-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-002-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-002-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-002-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 28
+        },
+        "prose": "Chemotherapy within 28 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-002-C08",
+        "kind": "exclusion",
+        "type": "contraindication",
+        "params": {
+          "drugs": [
+            "amiodarone"
+          ]
+        },
+        "prose": "Concurrent use of amiodarone is prohibited."
+      },
+      {
+        "criterion_id": "TRIAL-002-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-002-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-003",
+    "title": "Phase II study in C61",
+    "icd_group": "C61",
+    "sections": [
+      {
+        "section_id": "TRIAL-003-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C61. Age between 18 and 75 years at enrollment. ECOG performance status 0 to 2. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. At least 1 prior systemic therapy line(s). Chemotherapy within 21 days before enrollment. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-003-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C61"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C61."
+      },
+      {
+        "criterion_id": "TRIAL-003-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 75
+        },
+        "prose": "Age between 18 and 75 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-003-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 2
+        },
+        "prose": "ECOG performance status 0 to 2."
+      },
+      {
+        "criterion_id": "TRIAL-003-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-003-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-003-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-003-C07",
+        "kind": "inclusion",
+        "type": "prior_line",
+        "params": {
+          "min_lines": 1
+        },
+        "prose": "At least 1 prior systemic therapy line(s)."
+      },
+      {
+        "criterion_id": "TRIAL-003-C08",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 21
+        },
+        "prose": "Chemotherapy within 21 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-003-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-003-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-004",
+    "title": "Phase II study in C18",
+    "icd_group": "C18",
+    "sections": [
+      {
+        "section_id": "TRIAL-004-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C18. Age between 18 and 85 years at enrollment. ECOG performance status 0 to 0. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 28 days before enrollment. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-004-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C18"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C18."
+      },
+      {
+        "criterion_id": "TRIAL-004-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 85
+        },
+        "prose": "Age between 18 and 85 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-004-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 0
+        },
+        "prose": "ECOG performance status 0 to 0."
+      },
+      {
+        "criterion_id": "TRIAL-004-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-004-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-004-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-004-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 28
+        },
+        "prose": "Chemotherapy within 28 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-004-C08",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-004-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-005",
+    "title": "Phase II study in C81",
+    "icd_group": "C81",
+    "sections": [
+      {
+        "section_id": "TRIAL-005-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C81. Age between 18 and 75 years at enrollment. ECOG performance status 0 to 1. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 21 days before enrollment. Concurrent use of warfarin is prohibited. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-005-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C81"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C81."
+      },
+      {
+        "criterion_id": "TRIAL-005-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 75
+        },
+        "prose": "Age between 18 and 75 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-005-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 1
+        },
+        "prose": "ECOG performance status 0 to 1."
+      },
+      {
+        "criterion_id": "TRIAL-005-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-005-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-005-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-005-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 21
+        },
+        "prose": "Chemotherapy within 21 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-005-C08",
+        "kind": "exclusion",
+        "type": "contraindication",
+        "params": {
+          "drugs": [
+            "warfarin"
+          ]
+        },
+        "prose": "Concurrent use of warfarin is prohibited."
+      },
+      {
+        "criterion_id": "TRIAL-005-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-005-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-006",
+    "title": "Phase II study in C73",
+    "icd_group": "C73",
+    "sections": [
+      {
+        "section_id": "TRIAL-006-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C73. Age between 18 and 85 years at enrollment. ECOG performance status 0 to 1. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. At least 1 prior systemic therapy line(s). Chemotherapy within 28 days before enrollment. Concurrent use of amiodarone is prohibited. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-006-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C73"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C73."
+      },
+      {
+        "criterion_id": "TRIAL-006-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 85
+        },
+        "prose": "Age between 18 and 85 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-006-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 1
+        },
+        "prose": "ECOG performance status 0 to 1."
+      },
+      {
+        "criterion_id": "TRIAL-006-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-006-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-006-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-006-C07",
+        "kind": "inclusion",
+        "type": "prior_line",
+        "params": {
+          "min_lines": 1
+        },
+        "prose": "At least 1 prior systemic therapy line(s)."
+      },
+      {
+        "criterion_id": "TRIAL-006-C08",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 28
+        },
+        "prose": "Chemotherapy within 28 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-006-C09",
+        "kind": "exclusion",
+        "type": "contraindication",
+        "params": {
+          "drugs": [
+            "amiodarone"
+          ]
+        },
+        "prose": "Concurrent use of amiodarone is prohibited."
+      },
+      {
+        "criterion_id": "TRIAL-006-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-006-C11",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-007",
+    "title": "Phase II study in C50",
+    "icd_group": "C50",
+    "sections": [
+      {
+        "section_id": "TRIAL-007-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C50. Age between 18 and 75 years at enrollment. ECOG performance status 0 to 2. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 21 days before enrollment. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-007-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C50"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C50."
+      },
+      {
+        "criterion_id": "TRIAL-007-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 75
+        },
+        "prose": "Age between 18 and 75 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-007-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 2
+        },
+        "prose": "ECOG performance status 0 to 2."
+      },
+      {
+        "criterion_id": "TRIAL-007-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-007-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-007-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-007-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 21
+        },
+        "prose": "Chemotherapy within 21 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-007-C08",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-007-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-008",
+    "title": "Phase II study in C34",
+    "icd_group": "C34",
+    "sections": [
+      {
+        "section_id": "TRIAL-008-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C34. Age between 18 and 85 years at enrollment. ECOG performance status 0 to 0. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 28 days before enrollment. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-008-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C34"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C34."
+      },
+      {
+        "criterion_id": "TRIAL-008-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 85
+        },
+        "prose": "Age between 18 and 85 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-008-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 0
+        },
+        "prose": "ECOG performance status 0 to 0."
+      },
+      {
+        "criterion_id": "TRIAL-008-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-008-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-008-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-008-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 28
+        },
+        "prose": "Chemotherapy within 28 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-008-C08",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-008-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-009",
+    "title": "Phase II study in C61",
+    "icd_group": "C61",
+    "sections": [
+      {
+        "section_id": "TRIAL-009-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C61. Age between 18 and 75 years at enrollment. ECOG performance status 0 to 1. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. At least 1 prior systemic therapy line(s). Chemotherapy within 21 days before enrollment. Concurrent use of warfarin is prohibited. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-009-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C61"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C61."
+      },
+      {
+        "criterion_id": "TRIAL-009-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 75
+        },
+        "prose": "Age between 18 and 75 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-009-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 1
+        },
+        "prose": "ECOG performance status 0 to 1."
+      },
+      {
+        "criterion_id": "TRIAL-009-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-009-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-009-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-009-C07",
+        "kind": "inclusion",
+        "type": "prior_line",
+        "params": {
+          "min_lines": 1
+        },
+        "prose": "At least 1 prior systemic therapy line(s)."
+      },
+      {
+        "criterion_id": "TRIAL-009-C08",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 21
+        },
+        "prose": "Chemotherapy within 21 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-009-C09",
+        "kind": "exclusion",
+        "type": "contraindication",
+        "params": {
+          "drugs": [
+            "warfarin"
+          ]
+        },
+        "prose": "Concurrent use of warfarin is prohibited."
+      },
+      {
+        "criterion_id": "TRIAL-009-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-009-C11",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-010",
+    "title": "Phase II study in C18",
+    "icd_group": "C18",
+    "sections": [
+      {
+        "section_id": "TRIAL-010-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C18. Age between 18 and 85 years at enrollment. ECOG performance status 0 to 1. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 28 days before enrollment. Concurrent use of amiodarone is prohibited. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-010-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C18"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C18."
+      },
+      {
+        "criterion_id": "TRIAL-010-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 85
+        },
+        "prose": "Age between 18 and 85 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-010-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 1
+        },
+        "prose": "ECOG performance status 0 to 1."
+      },
+      {
+        "criterion_id": "TRIAL-010-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-010-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-010-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-010-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 28
+        },
+        "prose": "Chemotherapy within 28 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-010-C08",
+        "kind": "exclusion",
+        "type": "contraindication",
+        "params": {
+          "drugs": [
+            "amiodarone"
+          ]
+        },
+        "prose": "Concurrent use of amiodarone is prohibited."
+      },
+      {
+        "criterion_id": "TRIAL-010-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-010-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-011",
+    "title": "Phase II study in C81",
+    "icd_group": "C81",
+    "sections": [
+      {
+        "section_id": "TRIAL-011-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C81. Age between 18 and 75 years at enrollment. ECOG performance status 0 to 2. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. Chemotherapy within 21 days before enrollment. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-011-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C81"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C81."
+      },
+      {
+        "criterion_id": "TRIAL-011-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 75
+        },
+        "prose": "Age between 18 and 75 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-011-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 2
+        },
+        "prose": "ECOG performance status 0 to 2."
+      },
+      {
+        "criterion_id": "TRIAL-011-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-011-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-011-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-011-C07",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 21
+        },
+        "prose": "Chemotherapy within 21 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-011-C08",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-011-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  },
+  {
+    "trial_id": "TRIAL-012",
+    "title": "Phase II study in C73",
+    "icd_group": "C73",
+    "sections": [
+      {
+        "section_id": "TRIAL-012-S1",
+        "heading": "Eligibility",
+        "text": "Adults with histologically confirmed malignancy in ICD-10 group C73. Age between 18 and 85 years at enrollment. ECOG performance status 0 to 0. ANC >= 1.5 at screening. PLATELETS >= 100.0 at screening. BILIRUBIN <= 1.5 at screening. At least 1 prior systemic therapy line(s). Chemotherapy within 28 days before enrollment. No active infection requiring systemic treatment at enrollment. No active central nervous system metastases."
+      }
+    ],
+    "criteria": [
+      {
+        "criterion_id": "TRIAL-012-C01",
+        "kind": "inclusion",
+        "type": "diagnosis",
+        "params": {
+          "icd_group": "C73"
+        },
+        "prose": "Adults with histologically confirmed malignancy in ICD-10 group C73."
+      },
+      {
+        "criterion_id": "TRIAL-012-C02",
+        "kind": "inclusion",
+        "type": "age",
+        "params": {
+          "min_age": 18,
+          "max_age": 85
+        },
+        "prose": "Age between 18 and 85 years at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-012-C03",
+        "kind": "inclusion",
+        "type": "ecog",
+        "params": {
+          "max_ecog": 0
+        },
+        "prose": "ECOG performance status 0 to 0."
+      },
+      {
+        "criterion_id": "TRIAL-012-C04",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "anc",
+          "op": ">=",
+          "threshold": 1.5
+        },
+        "prose": "ANC >= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-012-C05",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "platelets",
+          "op": ">=",
+          "threshold": 100.0
+        },
+        "prose": "PLATELETS >= 100.0 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-012-C06",
+        "kind": "inclusion",
+        "type": "lab",
+        "params": {
+          "lab": "bilirubin",
+          "op": "<=",
+          "threshold": 1.5
+        },
+        "prose": "BILIRUBIN <= 1.5 at screening."
+      },
+      {
+        "criterion_id": "TRIAL-012-C07",
+        "kind": "inclusion",
+        "type": "prior_line",
+        "params": {
+          "min_lines": 1
+        },
+        "prose": "At least 1 prior systemic therapy line(s)."
+      },
+      {
+        "criterion_id": "TRIAL-012-C08",
+        "kind": "exclusion",
+        "type": "washout",
+        "params": {
+          "days": 28
+        },
+        "prose": "Chemotherapy within 28 days before enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-012-C09",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "active_infection",
+          "expect": false
+        },
+        "prose": "No active infection requiring systemic treatment at enrollment."
+      },
+      {
+        "criterion_id": "TRIAL-012-C10",
+        "kind": "exclusion",
+        "type": "note_fact",
+        "params": {
+          "fact": "cns_metastases",
+          "expect": false
+        },
+        "prose": "No active central nervous system metastases."
+      }
+    ]
+  }
+]

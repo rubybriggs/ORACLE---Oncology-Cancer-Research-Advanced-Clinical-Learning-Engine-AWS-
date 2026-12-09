@@ -1,0 +1,1 @@
+[{"Rules":[{"ResourceType":"collection","Resource":["collection/oracle-protocols"],"Permission":["aoss:APIAccessAll"]},{"ResourceType":"index","Resource":["index/oracle-protocols/*"],"Permission":["aoss:APIAccessAll"]}],"Principal":["arn:aws:iam::592444418608:role/ORACLE-ComputeStack-RetrieverFnRole149C556B-NrY50pt3I0bA","arn:aws:iam::592444418608:root"]}]

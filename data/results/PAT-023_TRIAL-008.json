@@ -1,0 +1,98 @@
+{
+  "patient_id": "PAT-023",
+  "trial_id": "TRIAL-008",
+  "eligible": false,
+  "confidence": 0.0,
+  "criteria_results": [
+    {
+      "criterion_id": "TRIAL-008-C01",
+      "kind": "inclusion",
+      "type": "diagnosis",
+      "passed": false,
+      "reason": "dx C81",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C02",
+      "kind": "inclusion",
+      "type": "age",
+      "passed": true,
+      "reason": "age 47.0",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C03",
+      "kind": "inclusion",
+      "type": "ecog",
+      "passed": false,
+      "reason": "ECOG 3.0",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C04",
+      "kind": "inclusion",
+      "type": "lab",
+      "passed": true,
+      "reason": "anc=3.0 vs >=1.5",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C05",
+      "kind": "inclusion",
+      "type": "lab",
+      "passed": true,
+      "reason": "platelets=105.0 vs >=100.0",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C06",
+      "kind": "inclusion",
+      "type": "lab",
+      "passed": true,
+      "reason": "bilirubin=1.42 vs <=1.5",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C07",
+      "kind": "exclusion",
+      "type": "washout",
+      "passed": true,
+      "reason": "washout",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C08",
+      "kind": "exclusion",
+      "type": "note_fact",
+      "passed": false,
+      "reason": "note active_infection=None",
+      "computed_by": "code"
+    },
+    {
+      "criterion_id": "TRIAL-008-C09",
+      "kind": "exclusion",
+      "type": "note_fact",
+      "passed": false,
+      "reason": "note cns_metastases=None",
+      "computed_by": "code"
+    }
+  ],
+  "extracted_facts": {},
+  "cited_chunks": [],
+  "requires_clinician_review": true,
+  "review_reasons": [
+    "LOW_CONFIDENCE",
+    "BORDERLINE_LAB",
+    "EXTRACTION_FAILED"
+  ],
+  "rationale": "code-computed eligibility over structured criteria; LLM extracted note facts only",
+  "audit_key": "audit/PAT-023/TRIAL-008/recommendation-20261209T122304Z.json",
+  "retrieved_criteria": [
+    "TRIAL-008-C09",
+    "TRIAL-008-C08",
+    "TRIAL-008-C01",
+    "TRIAL-008-C01",
+    "TRIAL-008-C03",
+    "TRIAL-008-C04"
+  ]
+}

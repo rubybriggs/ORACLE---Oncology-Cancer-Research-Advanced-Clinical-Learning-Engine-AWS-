@@ -1,0 +1,1311 @@
+[
+  {
+    "patient_id": "PAT-001",
+    "age": 35,
+    "sex": "F",
+    "icd_group": "C50",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 85.0,
+      "bilirubin": 1.35
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-002",
+    "age": 71,
+    "sex": "M",
+    "icd_group": "C34",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 85.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "metformin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-12"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-003",
+    "age": 89,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 2,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 200.0,
+      "bilirubin": 1.42
+    },
+    "medications": [
+      "amiodarone"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-22"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-004",
+    "age": 84,
+    "sex": "M",
+    "icd_group": "C18",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 130.0,
+      "bilirubin": 0.9
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-005",
+    "age": 85,
+    "sex": "F",
+    "icd_group": "C81",
+    "ecog": 2,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 95.0,
+      "bilirubin": 0.9
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-006",
+    "age": 60,
+    "sex": "F",
+    "icd_group": "C73",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 85.0,
+      "bilirubin": 1.58
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-007",
+    "age": 88,
+    "sex": "M",
+    "icd_group": "C50",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 95.0,
+      "bilirubin": 1.35
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-04-15"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-008",
+    "age": 70,
+    "sex": "F",
+    "icd_group": "C34",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 95.0,
+      "bilirubin": 1.58
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-22"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-009",
+    "age": 68,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 2,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 130.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: currently treating cellulitis with IV antibiotics; brain MRI shows progressive CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-010",
+    "age": 50,
+    "sex": "M",
+    "icd_group": "C18",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 85.0,
+      "bilirubin": 2.4
+    },
+    "medications": [
+      "amiodarone",
+      "atorvastatin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-011",
+    "age": 36,
+    "sex": "M",
+    "icd_group": "C81",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 85.0,
+      "bilirubin": 1.35
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-22"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: currently treating cellulitis with IV antibiotics; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-012",
+    "age": 53,
+    "sex": "M",
+    "icd_group": "C73",
+    "ecog": 0,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 130.0,
+      "bilirubin": 1.42
+    },
+    "medications": [
+      "lisinopril"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-013",
+    "age": 30,
+    "sex": "F",
+    "icd_group": "C50",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 200.0,
+      "bilirubin": 0.9
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-04-15"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; brain MRI shows progressive CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-014",
+    "age": 43,
+    "sex": "M",
+    "icd_group": "C34",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 105.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-015",
+    "age": 32,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 85.0,
+      "bilirubin": 1.58
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-016",
+    "age": 44,
+    "sex": "F",
+    "icd_group": "C18",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 85.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-04-15"
+      },
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-12"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; brain MRI shows progressive CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-017",
+    "age": 70,
+    "sex": "M",
+    "icd_group": "C81",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 85.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-018",
+    "age": 87,
+    "sex": "F",
+    "icd_group": "C73",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 200.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-04-15"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-019",
+    "age": 63,
+    "sex": "F",
+    "icd_group": "C50",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 130.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "lisinopril"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-04-15"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-020",
+    "age": 63,
+    "sex": "F",
+    "icd_group": "C34",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 105.0,
+      "bilirubin": 1.42
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-04-15"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-04-15"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-021",
+    "age": 34,
+    "sex": "M",
+    "icd_group": "C61",
+    "ecog": 2,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 85.0,
+      "bilirubin": 1.35
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: currently treating cellulitis with IV antibiotics; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-022",
+    "age": 54,
+    "sex": "M",
+    "icd_group": "C18",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 200.0,
+      "bilirubin": 1.35
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-023",
+    "age": 47,
+    "sex": "F",
+    "icd_group": "C81",
+    "ecog": 3,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 105.0,
+      "bilirubin": 1.42
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-024",
+    "age": 76,
+    "sex": "M",
+    "icd_group": "C73",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 105.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "amiodarone"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-025",
+    "age": 51,
+    "sex": "M",
+    "icd_group": "C50",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 95.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "metformin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; brain MRI shows progressive CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-026",
+    "age": 76,
+    "sex": "M",
+    "icd_group": "C34",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 200.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-027",
+    "age": 77,
+    "sex": "M",
+    "icd_group": "C61",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 95.0,
+      "bilirubin": 2.4
+    },
+    "medications": [
+      "lisinopril"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-04-15"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-028",
+    "age": 69,
+    "sex": "F",
+    "icd_group": "C18",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 200.0,
+      "bilirubin": 2.4
+    },
+    "medications": [
+      "atorvastatin"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-029",
+    "age": 66,
+    "sex": "M",
+    "icd_group": "C81",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 200.0,
+      "bilirubin": 0.9
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: currently treating cellulitis with IV antibiotics; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-030",
+    "age": 65,
+    "sex": "M",
+    "icd_group": "C73",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 105.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "atorvastatin"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-031",
+    "age": 67,
+    "sex": "M",
+    "icd_group": "C50",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 95.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-04-15"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-032",
+    "age": 57,
+    "sex": "M",
+    "icd_group": "C34",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 105.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "warfarin",
+      "metformin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-033",
+    "age": 56,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 200.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: currently treating cellulitis with IV antibiotics; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-034",
+    "age": 73,
+    "sex": "F",
+    "icd_group": "C18",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 200.0,
+      "bilirubin": 0.9
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-035",
+    "age": 41,
+    "sex": "F",
+    "icd_group": "C81",
+    "ecog": 0,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 105.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "metformin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-02"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-036",
+    "age": 44,
+    "sex": "F",
+    "icd_group": "C73",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 200.0,
+      "bilirubin": 2.4
+    },
+    "medications": [
+      "lisinopril"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-037",
+    "age": 61,
+    "sex": "F",
+    "icd_group": "C50",
+    "ecog": 3,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 200.0,
+      "bilirubin": 0.9
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-038",
+    "age": 50,
+    "sex": "M",
+    "icd_group": "C34",
+    "ecog": 0,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 95.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "amiodarone",
+      "lisinopril"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-27"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-039",
+    "age": 60,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 0,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 105.0,
+      "bilirubin": 1.42
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-27"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-02"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; brain MRI shows progressive CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-040",
+    "age": 60,
+    "sex": "M",
+    "icd_group": "C18",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 130.0,
+      "bilirubin": 0.9
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-041",
+    "age": 73,
+    "sex": "F",
+    "icd_group": "C81",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 105.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "metformin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-02"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-042",
+    "age": 43,
+    "sex": "F",
+    "icd_group": "C73",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 105.0,
+      "bilirubin": 2.4
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-043",
+    "age": 76,
+    "sex": "F",
+    "icd_group": "C50",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 200.0,
+      "bilirubin": 0.9
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-02"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-02"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: currently treating cellulitis with IV antibiotics; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-044",
+    "age": 62,
+    "sex": "F",
+    "icd_group": "C34",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 130.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-045",
+    "age": 46,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 130.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "warfarin",
+      "atorvastatin"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-10-12"
+      },
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-12"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-046",
+    "age": 74,
+    "sex": "M",
+    "icd_group": "C18",
+    "ecog": 0,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 95.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "amiodarone",
+      "lisinopril"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-047",
+    "age": 85,
+    "sex": "F",
+    "icd_group": "C81",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.42,
+      "platelets": 95.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "amiodarone",
+      "lisinopril"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-048",
+    "age": 69,
+    "sex": "M",
+    "icd_group": "C73",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 105.0,
+      "bilirubin": 0.9
+    },
+    "medications": [
+      "atorvastatin"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-049",
+    "age": 41,
+    "sex": "F",
+    "icd_group": "C50",
+    "ecog": 2,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 95.0,
+      "bilirubin": 1.42
+    },
+    "medications": [
+      "amiodarone"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-12"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-050",
+    "age": 64,
+    "sex": "F",
+    "icd_group": "C34",
+    "ecog": 3,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 85.0,
+      "bilirubin": 1.42
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-051",
+    "age": 88,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 3,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 200.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 1 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-052",
+    "age": 72,
+    "sex": "M",
+    "icd_group": "C18",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 130.0,
+      "bilirubin": 2.4
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: currently treating cellulitis with IV antibiotics; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-053",
+    "age": 52,
+    "sex": "F",
+    "icd_group": "C81",
+    "ecog": 2,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 105.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "amiodarone"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; brain MRI shows progressive CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-054",
+    "age": 53,
+    "sex": "F",
+    "icd_group": "C73",
+    "ecog": 1,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 200.0,
+      "bilirubin": 1.42
+    },
+    "medications": [
+      "lisinopril"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-055",
+    "age": 75,
+    "sex": "M",
+    "icd_group": "C50",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.27,
+      "platelets": 130.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "lisinopril"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-10-12"
+      },
+      {
+        "regimen": "doxorubicin",
+        "end_date": "2026-09-27"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-09-27"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 3 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-056",
+    "age": 89,
+    "sex": "F",
+    "icd_group": "C34",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 85.0,
+      "bilirubin": 2.4
+    },
+    "medications": [
+      "warfarin"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-057",
+    "age": 63,
+    "sex": "F",
+    "icd_group": "C61",
+    "ecog": 1,
+    "labs": {
+      "anc": 1.58,
+      "platelets": 105.0,
+      "bilirubin": 1.35
+    },
+    "medications": [
+      "warfarin",
+      "amiodarone"
+    ],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-058",
+    "age": 31,
+    "sex": "F",
+    "icd_group": "C18",
+    "ecog": 2,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 85.0,
+      "bilirubin": 1.42
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-059",
+    "age": 76,
+    "sex": "F",
+    "icd_group": "C81",
+    "ecog": 1,
+    "labs": {
+      "anc": 3.0,
+      "platelets": 200.0,
+      "bilirubin": 1.58
+    },
+    "medications": [
+      "lisinopril"
+    ],
+    "prior_therapies": [
+      {
+        "regimen": "FOLFOX",
+        "end_date": "2026-10-22"
+      },
+      {
+        "regimen": "carboplatin",
+        "end_date": "2026-04-15"
+      }
+    ],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 2 prior systemic line(s)."
+  },
+  {
+    "patient_id": "PAT-060",
+    "age": 86,
+    "sex": "M",
+    "icd_group": "C73",
+    "ecog": 0,
+    "labs": {
+      "anc": 1.95,
+      "platelets": 105.0,
+      "bilirubin": 0.9
+    },
+    "medications": [],
+    "prior_therapies": [],
+    "eval_date": "2026-11-01",
+    "clinical_note": "Oncology note: no active infection; no evidence of CNS metastases; documented 0 prior systemic line(s)."
+  }
+]

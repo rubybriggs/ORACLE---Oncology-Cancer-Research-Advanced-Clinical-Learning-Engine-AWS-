@@ -1,28 +1,26 @@
 #!/usr/bin/env python3
-import os
-
 import aws_cdk as cdk
-
-from cdk_app.cdk_app_stack import CdkAppStack
-
+from stacks.network_stack import NetworkStack
+from stacks.data_stack import DataStack
+from stacks.compute_stack import ComputeStack
 
 app = cdk.App()
-CdkAppStack(app, "CdkAppStack",
-    # If you don't specify 'env', this stack will be environment-agnostic.
-    # Account/Region-dependent features and context lookups will not work,
-    # but a single synthesized template can be deployed anywhere.
+env = cdk.Environment(account=app.node.try_get_context("account") or None,
+                      region="us-east-1")
 
-    # Uncomment the next line to specialize this stack for the AWS Account
-    # and Region that are implied by the current CLI configuration.
-
-    #env=cdk.Environment(account=os.getenv('CDK_DEFAULT_ACCOUNT'), region=os.getenv('CDK_DEFAULT_REGION')),
-
-    # Uncomment the next line if you know exactly what Account and Region you
-    # want to deploy the stack to. */
-
-    #env=cdk.Environment(account='123456789012', region='us-east-1'),
-
-    # For more information, see https://docs.aws.amazon.com/cdk/latest/guide/environments.html
-    )
-
+net = NetworkStack(app, "ORACLE-NetworkStack", env=env)
+data = DataStack(app, "ORACLE-DataStack", kms_key=net.kms_key,
+                 vpc=net.vpc,
+                 aoss_vpce_id=net.aoss_vpce_id, env=env)
+LIVE_COLLECTION_ID = "p5sa7wfq0sl1wdswrs4g"
+compute = ComputeStack(
+    app, "ORACLE-ComputeStack",
+    kms_key=net.kms_key, vpc=net.vpc,
+    protocols_bucket=data.protocols_bucket,
+    audit_bucket=data.audit_bucket,
+    patients_table=data.patients_table,
+    collection_name="oracle-protocols",
+    collection_id=LIVE_COLLECTION_ID,
+    collection_endpoint=f"https://{LIVE_COLLECTION_ID}.us-east-1.aoss.amazonaws.com",
+    env=env)
 app.synth()
